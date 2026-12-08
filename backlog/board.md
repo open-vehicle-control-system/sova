@@ -1,5 +1,5 @@
 # Kanban Board Export (powered by Backlog.md)
-Generated on: 2026-12-07T12:38:02Z
+Generated on: 2026-12-08T13:55:11Z
 Project: SOVA
 
 | To Do | In Progress | Done |
